@@ -60,7 +60,6 @@ class Battery:
         if self.battery_size != 65:
             self.battery_size = 65
         
-    
 class ElectricCar(Car):
     """Represent aspects of a car, specific to electric vehicles."""
     
@@ -92,5 +91,3 @@ my_leaf.battery.describe_battery()
 my_leaf.battery.get_range()
 my_leaf.battery.upgrade_battery()
 my_leaf.battery.get_range()
-
-
