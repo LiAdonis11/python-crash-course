@@ -1,0 +1,7 @@
+In Python you can make decisions based on conditions.
+
+In Python you can repeatedly execute code using loops.
+
+In Python you can reuse code using functions.
+
+In Python you can do almost anything.
